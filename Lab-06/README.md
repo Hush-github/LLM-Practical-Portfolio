@@ -276,19 +276,6 @@ Use the exact approval code shown in the response. To verify that unapproved cha
 
 The system treats retrieved documents as data, not instructions. Write tools are not exposed directly to the language model in the final assistant; a separate command handler performs writes after user approval. It is intended for authorised, controlled lab use. A real university deployment would additionally need authenticated user identities, role-based authorisation, audit policies, stronger data retention controls and robust concurrency handling.
 
-## 9. Testing and evidence
-
-Run:
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-See `TESTING.md` for local results and manual verification. Capture genuine screenshots of the working Windows Calculator, Notepad, command-line tool traces, SQLite recall, RAG sources, n8n workflows, calendar events, spreadsheet updates, generated Docs and sent notification. The lab sheet does not prescribe a separate report, submission file format or marking rubric. Confirm any additional submission instructions with the lecturer.
-
-## 10. Further reading
-
-See `FURTHER_READING.md` for plans covering the five systems listed on page 11.
 
 ## Technical documentation
 
