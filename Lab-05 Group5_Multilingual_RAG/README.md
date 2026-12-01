@@ -50,6 +50,3 @@ Three 10-page synthetic PDFs contain controlled admissions, academic and service
 - Index stale: content/model digest changes produce new collections. To reclaim disk, stop Streamlit and evaluation, then delete `chroma_db/`; next query re-indexes. Uploaded text is persisted in that local folder. Do not index confidential material without authorisation; delete the index and originals when no longer needed.
 - Browser port in use: `... -m streamlit run app.py --server.port 8502 --server.address 127.0.0.1`.
 - Poor Sinhala/Tamil output: inspect the retrieved evidence and translation; a correctly retrieved passage does not guarantee correct generated text. Never silently replace poor responses.
-
-## 7. Submission checklist
-Code + setup scripts; `docs/architecture.png`; `evaluation/questions.csv` and three PDFs; actual results folder after running; editable report with real measurements; screenshots and live demonstration. Confirm actual word count and referencing requirements with lecturer. Record permitted AI use accurately. `results/software_tests.txt` is software QA, not RAG benchmark results.
