@@ -1,0 +1,14 @@
+langchain>=1,<2
+langchain-ollama>=1,<2
+pyautogui>=0.9.54,<1; sys_platform == 'win32'
+pygetwindow>=0.0.9,<1; sys_platform == 'win32'
+psutil>=6,<8
+pypdf>=5,<7
+numpy>=1.26,<3
+python-dotenv>=1,<2
+google-api-python-client>=2,<3
+google-auth-httplib2>=0.2,<1
+google-auth-oauthlib>=1,<2
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+tzdata>=2025.1

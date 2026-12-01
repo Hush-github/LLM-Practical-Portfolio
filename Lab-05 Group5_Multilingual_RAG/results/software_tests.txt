@@ -1,0 +1,13 @@
+test_cache_identity (test_project.ProjectTests.test_cache_identity) ... ok
+test_dataset_and_pdf_evidence (test_project.ProjectTests.test_dataset_and_pdf_evidence) ... ok
+test_metrics (test_project.ProjectTests.test_metrics) ... ok
+test_model_routing (test_project.ProjectTests.test_model_routing) ... ok
+test_no_hits (test_project.ProjectTests.test_no_hits) ... ok
+test_pipeline_mocked (test_project.ProjectTests.test_pipeline_mocked) ... ok
+test_summary_missing_and_errors (test_project.ProjectTests.test_summary_missing_and_errors) ... ok
+test_translation (test_project.ProjectTests.test_translation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.199s
+
+OK

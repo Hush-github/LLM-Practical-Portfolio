@@ -1,0 +1,19 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "models": {
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d"
+  },
+  "llm": "llama3.2:3b",
+  "top_k": 5,
+  "retrieval_only": true,
+  "concepts": 3,
+  "files": {
+    "Demo_Academic.pdf": "99f896f97698f439ceafe29497ed4db2973fb07f3d63b117fe2342684dcc9edd",
+    "Demo_Admissions.pdf": "d4e8cfe68c8abf07b76219126c1be98adc1691850bd3a318b07afaed31bd4726",
+    "Demo_Services.pdf": "82dc3c2adecadaf594816638688d6e96113bcbff5a38b7f8411b7e7b51f4e21d"
+  },
+  "warnings": []
+}

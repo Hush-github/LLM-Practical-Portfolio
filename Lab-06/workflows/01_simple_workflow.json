@@ -1,0 +1,58 @@
+{
+  "name": "Lab 6 - Simple Workflow",
+  "nodes": [
+    {
+      "id": "1777b6c0-de6e-4b62-80c5-b0a930eae7e4",
+      "name": "When clicking Execute workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "670ef96e-70d0-4fc0-b4c2-99998d3f7ea9",
+      "name": "Edit Fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "3cccb638-fe77-40b1-b75c-05ee68710db5",
+              "name": "message",
+              "value": "PUSL 3205 Lab 6 - workflow running",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Colombo"
+  },
+  "pinData": {}
+}

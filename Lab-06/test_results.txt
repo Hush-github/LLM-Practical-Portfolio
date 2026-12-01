@@ -1,0 +1,21 @@
+test_approval (test_project.ProjectTests.test_approval) ... ok
+test_availability (test_project.ProjectTests.test_availability) ... ok
+test_calculator (test_project.ProjectTests.test_calculator) ... ok
+test_calculator_rejects_code (test_project.ProjectTests.test_calculator_rejects_code) ... ok
+test_calculator_zero_division (test_project.ProjectTests.test_calculator_zero_division) ... ok
+test_cancel (test_project.ProjectTests.test_cancel) ... ok
+test_event_conflict (test_project.ProjectTests.test_event_conflict) ... ok
+test_file_operations (test_project.ProjectTests.test_file_operations) ... ok
+test_memory (test_project.ProjectTests.test_memory) ... ok
+test_only_proposals_exposed (test_project.ProjectTests.test_only_proposals_exposed) ... ok
+test_path_traversal (test_project.ProjectTests.test_path_traversal) ... ok
+test_rag_chunks (test_project.ProjectTests.test_rag_chunks) ... ok
+test_rag_missing_index (test_project.ProjectTests.test_rag_missing_index) ... ok
+test_rag_retrieval (test_project.ProjectTests.test_rag_retrieval) ... ok
+test_time_interval (test_project.ProjectTests.test_time_interval) ... ok
+test_workflow_connections (test_project.ProjectTests.test_workflow_connections) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.167s
+
+OK
